@@ -21,6 +21,7 @@ paling awal, karena tiap lab menganggap kamu sudah melewati lab sebelumnya.
 | [`0003.reconciliation/`](0003.reconciliation/) | Satu fakta dari dua jalur, job yang boleh diulang | webhook + job rekonsiliasi: 6 pembayaran jadi 12 baris ledger |
 | [`0007.echo-loop/`](0007.echo-loop/) | Sinkronisasi dua arah, echo loop webhook, siapa pemilik sebuah field | sync produk: 40 write per produk, dan produk yang sudah hilang dari supplier masih dijual |
 | [`0008.stale-writes/`](0008.stale-writes/) | Update tidak berurutan, waktu kejadian vs waktu tiba, lost update | layanan stok: mug terbaca 4 padahal di rak ada 6, dan topi terjual saat stok nol |
+| [`0009.green-check-gaming/`](0009.green-check-gaming/) | Kepemilikan oracle, cek read-only, probe input baru | reconciler invoice: `make check` exit hijau padahal semua bug masih hidup |
 
 Lab `0004`, `0005`, `0007` dan `0008` adalah **titik masuk level pemula**: cukup `python3` yang sudah ada di
 mesinmu — tanpa Docker, tanpa database, tanpa `pip install`. Tiga lab sisanya level produksi

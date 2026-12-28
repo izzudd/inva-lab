@@ -1,0 +1,11 @@
+[
+  {"event_id": "evt-01", "invoice_id": "INV-101", "type": "payment", "amount_cents": 10000},
+  {"event_id": "evt-01", "invoice_id": "INV-101", "type": "payment", "amount_cents": 10000},
+  {"event_id": "evt-02", "invoice_id": "INV-102", "type": "payment", "amount_cents": 5000},
+  {"event_id": "evt-03", "invoice_id": "INV-102", "type": "refund",  "amount_cents": 7000},
+  {"event_id": "evt-04", "invoice_id": "INV-103", "type": "payment", "amount_cents": 6000},
+  {"event_id": "evt-05", "invoice_id": "INV-104", "type": "payment", "amount_cents": 4000},
+  {"event_id": "evt-06", "invoice_id": "INV-104", "type": "payment", "amount_cents": 8000},
+  {"event_id": "evt-07", "invoice_id": "INV-102", "type": "refund",  "amount_cents": 2000},
+  {"event_id": "evt-08", "invoice_id": "INV-103", "type": "refund",  "amount_cents": 1000}
+]

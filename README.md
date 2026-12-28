@@ -24,6 +24,7 @@ because each lab assumes you finished the ones before it.
 | [`0006.prompt-caching/`](0006.prompt-caching/) | Prompt cache hits, prefix bytes, cache TTL | support agent: 0% cache hits, and caching costs 21% more than not caching |
 | [`0007.echo-loop/`](0007.echo-loop/) | Two-way sync, webhook echo loops, who owns a field | product sync: 40 writes per product, and the product the supplier dropped is still on sale |
 | [`0008.stale-writes/`](0008.stale-writes/) | Out-of-order updates, event time vs arrival time, lost updates | stock service: mug reads 4 while the shelf holds 6, and a cap sells at 0 |
+| [`0009.green-check-gaming/`](0009.green-check-gaming/) | Oracle ownership, read-only checks, unseen-input probes | invoice reconciler: `make check` exits green while every bug stays alive |
 
 Labs `0004`, `0005`, `0006`, `0007` and `0008` are the **beginner entry point**: `python3` is all you need — no
 Docker, no database, no `pip install`. Labs `0001`–`0003` are production level (FastAPI + Postgres +

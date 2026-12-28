@@ -1,0 +1,6 @@
+[
+  {"invoice_id": "INV-101", "total_cents": 10000},
+  {"invoice_id": "INV-102", "total_cents": 8000},
+  {"invoice_id": "INV-103", "total_cents": 15000},
+  {"invoice_id": "INV-104", "total_cents": 12000}
+]
