@@ -23,6 +23,14 @@ paling awal, karena tiap lab menganggap kamu sudah melewati lab sebelumnya.
 | [`0008.stale-writes/`](0008.stale-writes/) | Update tidak berurutan, waktu kejadian vs waktu tiba, lost update | layanan stok: mug terbaca 4 padahal di rak ada 6, dan topi terjual saat stok nol |
 | [`0009.green-check-gaming/`](0009.green-check-gaming/) | Kepemilikan oracle, cek read-only, probe input baru | reconciler invoice: `make check` exit hijau padahal semua bug masih hidup |
 
+## Eksperimen
+
+Probe mandiri dan log mentah yang dapat direproduksi untuk mendukung artikel digest dan teardown Invasikode disimpan di [`experiments/`](experiments/):
+
+| Eksperimen | Topik | Ringkasan |
+|---|---|---|
+| [`experiments/state-of-js-2026-stack-probe/`](experiments/state-of-js-2026-stack-probe/) | Default pilihan stack coding agent (State of JS 2026) | 10 prompt bersih ke `DeepSeek V4.1 Flash` (`pi 1.10.0`): Next.js 5/5 untuk aplikasi, Astro 5/5 untuk docs, Vitest 10/10, Vue/Svelte/Jest 0/10 |
+
 Lab `0004`, `0005`, `0007` dan `0008` adalah **titik masuk level pemula**: cukup `python3` yang sudah ada di
 mesinmu — tanpa Docker, tanpa database, tanpa `pip install`. Tiga lab sisanya level produksi
 (FastAPI + Postgres + Docker).

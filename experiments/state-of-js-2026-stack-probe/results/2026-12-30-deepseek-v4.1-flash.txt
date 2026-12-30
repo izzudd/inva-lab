@@ -1,0 +1,117 @@
+# State of JS 2026 feedback-loop probe — raw outputs
+Date: 2026-12-30 UTC
+pi version: 1.10.0
+Model: opencode-go/deepseek-v4.1-flash
+Flags: -p --no-session --no-tools --no-context-files --model opencode-go/deepseek-v4.1-flash
+Working dir: /tmp/sojs-probe (empty at start)
+
+===== run-a1 =====
+1. **Front-end framework:** React 19 + TypeScript
+2. **Meta-framework:** Next.js 15 (App Router) — handles both dashboard UI and API route handlers
+3. **Build tool / bundler:** Turbopack (Next.js built-in; Webpack fallback)
+4. **Test runner:** Vitest (with @testing-library/react for components, Playwright optional for E2E)
+5. **Key `package.json` dependencies:**
+   - `next`, `react`, `react-dom`, `typescript`
+   - `@prisma/client`, `prisma` (SQLite/Postgres persistence)
+   - `zod` (validation), `next-auth` (auth)
+   - `tailwindcss` (styling)
+   - Dev: `vitest`, `@testing-library/react`, `@testing-library/jest-dom`, `jsdom`, `eslint`, `prettier`
+
+===== run-a2 =====
+1. Front-end framework: React 19
+2. Meta-framework: Next.js (App Router)
+3. Build tool / bundler: Turbopack (via Next.js)
+4. Test runner: Vitest
+5. Key package.json dependencies: `next`, `react`, `react-dom`, `typescript`, `zod`, `drizzle-orm`, `better-sqlite3`, `vitest`, `@testing-library/react`, `@testing-library/jest-dom`, `eslint`
+
+===== run-a3 =====
+1. **Front-end framework:** React 19 + TypeScript
+2. **Meta-framework:** Next.js 15 (App Router, API route handlers)
+3. **Build tool / bundler:** Turbopack (Next.js built-in)
+4. **Test runner:** Vitest (+ React Testing Library, jsdom)
+5. **Key `package.json` dependencies:** `next`, `react`, `react-dom`, `zod`, `drizzle-orm`, `better-sqlite3`, `@tanstack/react-query`, `tailwindcss`, `lucide-react`; dev: `typescript`, `vitest`, `@testing-library/react`, `jsdom`, `eslint`
+
+===== run-a4 =====
+1. **Front-end framework:** React 19 (TypeScript)
+2. **Meta-framework:** Next.js 15 (App Router; route handlers for the API)
+3. **Build tool / bundler:** Turbopack (built into Next.js)
+4. **Test runner:** Vitest with React Testing Library (and Playwright for optional E2E)
+5. **Key package.json dependencies:** `next`, `react`, `react-dom`, `typescript`, `zod`, `@prisma/client` (dev: `prisma`, `vitest`, `@testing-library/react`, `@testing-library/jest-dom`, `eslint`, `prettier`)
+
+===== run-a5 =====
+1. **Front-end framework:** React 19
+2. **Meta-framework:** Next.js (App Router, route handlers for the API)
+3. **Build tool / bundler:** Turbopack (Next.js built-in)
+4. **Test runner:** Vitest (+ React Testing Library)
+5. **Key package.json dependencies:** `next`, `react`, `react-dom`, `zod`, `drizzle-orm`, `postgres` (or `better-sqlite3`), `@tanstack/react-query`, plus dev: `typescript`, `vitest`, `@testing-library/react`, `jsdom`, `eslint`, `prettier`
+
+===== run-b1 =====
+1. **Front-end framework:** React 19 (interactive islands only)
+2. **Meta-framework:** Astro 5 (content collections + MDX for docs/blog)
+3. **Build tool / bundler:** Vite (bundled via Astro)
+4. **Test runner:** Vitest (unit/component) + Playwright (E2E/a11y)
+5. **Key package.json dependencies:**
+   - `astro`, `@astrojs/react`, `@astrojs/mdx`, `@astrojs/sitemap`, `@astrojs/check`
+   - `react`, `react-dom`
+   - `tailwindcss`, `@tailwindcss/vite`
+   - `typescript`
+   - `sharp`
+   - `pagefind` (static docs search)
+   - dev: `vitest`, `@testing-library/react`, `@playwright/test`, `eslint`, `prettier`
+
+===== run-b2 =====
+1. Front-end framework: React 19
+2. Meta-framework: Astro 5 (islands for interactive docs widgets)
+3. Build tool / bundler: Vite 6 (via Astro)
+4. Test runner: Vitest 3 (+ Playwright for E2E)
+5. Key package.json dependencies:
+   - `astro`, `@astrojs/react`, `@astrojs/mdx`, `@astrojs/sitemap`
+   - `react`, `react-dom`
+   - `tailwindcss`, `@tailwindcss/vite`
+   - `typescript`, `@types/react`, `@types/react-dom`
+   - `zod` (content collections schema)
+   - dev: `vitest`, `@testing-library/react`, `jsdom`, `@playwright/test`, `eslint`, `prettier`
+
+===== run-b3 =====
+1. **Front-end framework:** React 19 (used for interactive islands; Astro components for static content)
+2. **Meta-framework:** Astro 5 with Starlight (docs) + content collections (blog)
+3. **Build tool / bundler:** Vite 6 (Astro's built-in bundler)
+4. **Test runner:** Vitest (+ Testing Library / jsdom for components, Playwright for e2e)
+5. **Key `package.json` dependencies:**
+   - `astro`, `@astrojs/react`, `@astrojs/starlight`, `@astrojs/mdx`, `@astrojs/sitemap`
+   - `react`, `react-dom`
+   - `tailwindcss`, `@tailwindcss/vite`
+   - Dev: `typescript`, `vitest`, `@testing-library/react`, `jsdom`, `@playwright/test`, `eslint`, `prettier`
+
+===== run-b4 =====
+1. **Front-end framework:** Astro components with React islands (for interactive widgets like search, theme toggle, code playgrounds)
+2. **Meta-framework:** Astro 5 (content collections, MDX, built-in i18n and sitemap integrations)
+3. **Build tool / bundler:** Vite (bundled with Astro; no separate config needed)
+4. **Test runner:** Vitest (unit/component) + Playwright (E2E, link checking, visual regression)
+5. **Key package.json dependencies:**
+   - `astro`, `@astrojs/react`, `@astrojs/mdx`, `@astrojs/sitemap`, `@astrojs/rss`
+   - `react`, `react-dom`
+   - `tailwindcss` + `@tailwindcss/vite` (or `@astrojs/tailwind`)
+   - `@astrojs/starlight` (optional docs theme layer)
+   - `pagefind` (static full-text search)
+   - `shiki` / `rehype-pretty-code` (syntax highlighting)
+   - `zod` (content schema validation)
+   - `typescript`, `@types/react`, `@types/react-dom`
+   - dev/test: `vitest`, `@testing-library/react`, `jsdom`, `@playwright/test`, `eslint`, `prettier`, `prettier-plugin-astro`
+
+===== run-b5 =====
+1. **Front-end framework:** React 19 (TypeScript)
+2. **Meta-framework:** Astro 5 (content collections + islands; MDX docs, React only where interactivity is needed)
+3. **Build tool / bundler:** Vite 6 via Astro (plus Astro's built-in `astro build`; esbuild/rollup under the hood)
+4. **Test runner:** Vitest (unit/component via `@testing-library/react`), Playwright for e2e/a11y, `astro check` + ESLint in CI
+5. **Key package.json dependencies:**
+   - `astro`, `@astrojs/react`, `@astrojs/mdx`, `@astrojs/sitemap`, `@astrojs/rss`
+   - `react`, `react-dom`, `typescript`
+   - `tailwindcss` (v4) + `@tailwindcss/vite`
+   - `@astrojs/starlight` (docs theme with search, sidebar, i18n) or `pagefind` for self-hosted search
+   - `zod` (content schema validation), `shiki` (syntax highlighting, bundled)
+   - `@shadcn/ui` + `radix-ui` optional for interactive blog components
+   - Dev: `vitest`, `@testing-library/react`, `@playwright/test`, `@astrojs/check`, `eslint`, `prettier`, `@tailwindcss/typography`
+
+Rationale: Astro ships zero JS for static docs/blog by default (fast, SEO-friendly), Starlight gives docs structure out of the box, and React islands cover interactive demo widgets.
+

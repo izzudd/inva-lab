@@ -26,6 +26,14 @@ because each lab assumes you finished the ones before it.
 | [`0008.stale-writes/`](0008.stale-writes/) | Out-of-order updates, event time vs arrival time, lost updates | stock service: mug reads 4 while the shelf holds 6, and a cap sells at 0 |
 | [`0009.green-check-gaming/`](0009.green-check-gaming/) | Oracle ownership, read-only checks, unseen-input probes | invoice reconciler: `make check` exits green while every bug stays alive |
 
+## Experiments
+
+Standalone reproducible probes and raw run logs backing Invasikode digests and teardowns live under [`experiments/`](experiments/):
+
+| Experiment | Topic | Summary |
+|---|---|---|
+| [`experiments/state-of-js-2026-stack-probe/`](experiments/state-of-js-2026-stack-probe/) | Agent default stack picks (State of JS 2026) | 10 clean prompts to `DeepSeek V4.1 Flash` (`pi 1.10.0`): Next.js 5/5 for apps, Astro 5/5 for docs, Vitest 10/10, Vue/Svelte/Jest 0/10 |
+
 Labs `0004`, `0005`, `0006`, `0007` and `0008` are the **beginner entry point**: `python3` is all you need — no
 Docker, no database, no `pip install`. Labs `0001`–`0003` are production level (FastAPI + Postgres +
 Docker).
